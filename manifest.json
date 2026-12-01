@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-11-28T09:52:44.797Z",
+  "generatedAt": "2026-12-01T21:41:56.124Z",
   "assets": [
     {
       "from": "apps/twikoo/public/twikoo.min.js",
       "to": "apps/minsp-static-assets/twikoo/twikoo.min.js",
-      "size": 1124594
+      "size": 1124467
     },
     {
       "from": "apps/twikoo/public/twikoo.min.js.LICENSE.txt",
       "to": "apps/minsp-static-assets/twikoo/twikoo.min.js.LICENSE.txt",
-      "size": 764
+      "size": 763
     },
     {
       "from": "apps/twikoo/public/twikoo.css",
       "to": "apps/minsp-static-assets/twikoo/twikoo.css",
-      "size": 441647
+      "size": 441646
     },
     {
       "from": "public/js/uikit.min.js",
