@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T19:09:20.811Z",
+  "generatedAt": "2026-12-07T19:24:18.868Z",
   "assets": [
     {
       "from": "apps/twikoo/public/twikoo.min.js",
       "to": "apps/minsp-static-assets/twikoo/twikoo.min.js",
-      "size": 1131781
+      "size": 1132522
     },
     {
       "from": "apps/twikoo/public/twikoo.min.js.LICENSE.txt",
@@ -14,7 +14,7 @@
     {
       "from": "apps/twikoo/public/twikoo.css",
       "to": "apps/minsp-static-assets/twikoo/twikoo.css",
-      "size": 435056
+      "size": 435078
     },
     {
       "from": "public/js/uikit.min.js",
